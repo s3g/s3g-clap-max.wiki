@@ -33,9 +33,38 @@ the sender also has an instrument after Relay or Tracker, both that
 instrument and the remote instrument can sound. Keep the sender on a
 separate MIDI track when you want only the remote instrument.
 
-To send to an s3g instrument wrapper on another track, select its matching
-**MIDI IN** bus instead of adding the bridge. The private bus preserves MIDI
-channel bytes; set the receiving CLAP's own MIDI channel in its editor.
+### Example: Relay to Drum Kick and Drum Snare
+
+Use three MIDI tracks to let Relay sequence two s3g Drum instruments while
+each drum keeps its own stereo output:
+
+```text
+Track 1: s3g Relay ── MIDI OUT 01 ──┬── Track 2: s3g Drum Kick  (MIDI IN 01)
+                                    └── Track 3: s3g Drum Snare (MIDI IN 01)
+```
+
+1. On Track 1, load **s3g Relay**. Leave its **MIDI IN = OFF** and set
+   **MIDI OUT = 01**. In Relay's **EDITOR**, select relay R1 and set its
+   **Pitch Mode = Fixed**, **MIDI Note = 36**, and **MIDI Channel = 1**.
+   Set R2 to **Fixed**, **MIDI Note = 38**, and **MIDI Channel = 2**. For a
+   first test, set R3–R8's MIDI Note to **Off** so they do not trigger
+   additional hits.
+2. On Track 2, load **s3g Drum Kick** and set the wrapper's
+   **MIDI IN = 01**. In its **EDITOR**, set **MIDI RECEIVE = CH 1**.
+3. On Track 3, load **s3g Drum Snare** and set **MIDI IN = 01**. In its
+   **EDITOR**, set **MIDI RECEIVE = CH 2**.
+4. Start Live's transport. R1's note 36 plays Kick; R2's note 38 plays
+   Snare. Keep both Drum tracks unmuted and use their ordinary stereo
+   outputs—no 36-channel audio bus or Main hardware device is needed.
+
+The two Drum wrappers receive the same private MIDI bus but filter by MIDI
+channel inside their CLAP editors. This matters because [Drum Kick](https://s3g.github.io/s3g-dsp/drum-kick.html)
+and [Drum Snare](https://s3g.github.io/s3g-dsp/drum-snare.html) can both
+respond to notes other than their reference notes. Leave either editor at
+**OMNI** only if that drum should respond to *both* relays. The Drum
+wrappers receive the bus directly: do not add **s3g MIDI Bus to Live** or
+set Live's **MIDI From** to the Relay track for this example. Their
+**TRIGGER** buttons audition the instruments without testing the MIDI bus.
 
 If a MIDI effect's **MIDI IN** and **MIDI OUT** use the same bus number, its
 private bus output is suppressed to prevent feedback. Its direct same-track
