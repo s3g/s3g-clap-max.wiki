@@ -27,7 +27,10 @@ the same track.
    **MIDI CH = ALL** for every channel, or **01–16** to pass only one.
 3. Use Live's normal track monitoring to hear the destination instrument.
 
-[![s3g MIDI Bus to Live in Live with MIDI IN set to 01](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/midi-bus-to-live-in-01.png)](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/midi-bus-to-live-in-01.png)
+[![s3g MIDI Bus to Live in Live with MIDI IN 01 and MIDI CH 03 visible](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/midi-bus-to-live-in-01.png)](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/midi-bus-to-live-in-01.png)
+
+**MIDI CH = 03** is just the pictured filter setting; choose the channel
+sent by the notes you want this track to play.
 
 The bridge filters only its private bus. Live's **MIDI From** channel chooser
 filters the track input, not MIDI inserted by this bridge; ordinary incoming
