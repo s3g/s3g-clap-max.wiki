@@ -10,7 +10,7 @@ For an Ambisonic speaker setup, the device order is:
 
 **s3g Bus Receive 36 → s3g Ambi Decoder Speaker → s3g Main Hardware Out 32**
 
-![Live device chain with Bus Receive 36 on bus 02, Ambi Decoder Speaker, and Main Hardware Out 32](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/receive-decoder-main-chain.png)
+[![Live device chain with Bus Receive 36 on bus 02, Ambi Decoder Speaker, and Main Hardware Out 32](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/receive-decoder-main-chain.png)](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/receive-decoder-main-chain.png)
 
 Set Receive's **BUS** to the encoder's Send bus. Configure the speaker
 layout in the decoder's **EDITOR**. In Main, use the mono channel map to
@@ -18,14 +18,14 @@ choose which decoded channel reaches each output slot, then choose the
 corresponding Live hardware stereo pairs in **HARDWARE**. This allows
 individual mono assignments inside Live's pair-based output system.
 
-![s3g Main Hardware Out 32 in Live, showing its linked gain and first page of the mono channel map](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/main-hardware-out-32.png)
+[![s3g Main Hardware Out 32 in Live, showing its linked gain and first page of the mono channel map](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/main-hardware-out-32.png)](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/main-hardware-out-32.png)
 
 The **IN 01–08** menu changes which eight input channels the grid displays;
 the columns are output slots 01–32. The **HARDWARE** button opens the Live
 output-pair assignments. The grid remaps mono channels before those pair
 assignments.
 
-![Main Hardware Out's Hardware Output Pairs popup in Live, showing stereo-pair assignments and No Output choices](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/main-hardware-output-pairs.png)
+[![Main Hardware Out's Hardware Output Pairs popup in Live, showing stereo-pair assignments and No Output choices](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/main-hardware-output-pairs.png)](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/main-hardware-output-pairs.png)
 
 Each popup menu assigns one pair of Main's output slots to a Live hardware
 stereo pair. Choose **No Output** for pairs you are not using. Available

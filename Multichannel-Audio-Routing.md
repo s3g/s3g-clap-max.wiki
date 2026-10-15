@@ -15,7 +15,7 @@ This example feeds **s3g Ambi Encoder Path** from a stereo source.
    Choose **DRY KEEP** if the source should also play on its own track, or
    **BUS ONLY** if it should not.
 
-   ![s3g Bus Send 36 in Live set to send two stereo source channels on audio bus 01](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/bus-send-36-stereo-to-01.png)
+   [![s3g Bus Send 36 in Live set to send two stereo source channels on audio bus 01](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/bus-send-36-stereo-to-01.png)](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/bus-send-36-stereo-to-01.png)
 
 2. On a separate audio track, put **s3g Bus Receive 36** immediately before
    **s3g Ambi Encoder Path**. Set **BUS = 01**. Leave **MON = OFF** for a
@@ -30,9 +30,9 @@ automatically; no **NEXT** switch is required.
 3. After the encoder, add another **s3g Bus Send 36**. Select
    **INPUT = CHAIN 36**, **CH = 36**, **SLOT = 01**, and **BUS = 02**.
 
-   ![Encoder track in Live: Bus Receive 36 on bus 01, Ambi Encoder Path, then Bus Send 36 carrying chain channels 01–36 on bus 02](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/receive-ambi-path-send-36-chain.png)
+   [![Encoder track in Live: Bus Receive 36 on bus 01, Ambi Encoder Path, then Bus Send 36 carrying chain channels 01–36 on bus 02](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/receive-ambi-path-send-36-chain.png)](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/receive-ambi-path-send-36-chain.png)
 
-   ![Bus Send 36 after the encoder set to CHAIN 36, CH 36, and SND BUS 02](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/bus-send-36-chain-to-02.png)
+   [![Bus Send 36 after the encoder set to CHAIN 36, CH 36, and SND BUS 02](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/bus-send-36-chain-to-02.png)](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/bus-send-36-chain-to-02.png)
 
    For this stereo-source example, set Path's **INPUTS = 2** in its editor.
    Set **ORDER = 5OA** to produce 36 active Ambisonic channels. The Send's
@@ -40,13 +40,13 @@ automatically; no **NEXT** switch is required.
    See the [Path plugin controls](https://s3g.github.io/s3g-dsp/ambi-encoder-path.html)
    for other input counts and orders.
 
-   ![Ambi Encoder Path editor controls showing ORDER 5OA and INPUTS 2](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/ambi-encoder-path-5oa-controls.png)
+   [![Ambi Encoder Path editor controls showing ORDER 5OA and INPUTS 2](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/ambi-encoder-path-5oa-controls.png)](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/ambi-encoder-path-5oa-controls.png)
 
    [View the complete Ambi Encoder Path editor](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/ambi-encoder-path-editor-5oa-inputs-2.png).
 4. On the decoder track, put **s3g Bus Receive 36** (**BUS = 02**) before a
    compatible decoder, such as **s3g Ambi Decoder Speaker**.
 
-   ![Live device chain with Bus Receive 36 on bus 02, Ambi Decoder Speaker, and Main Hardware Out 32](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/receive-decoder-main-chain.png)
+   [![Live device chain with Bus Receive 36 on bus 02, Ambi Decoder Speaker, and Main Hardware Out 32](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/receive-decoder-main-chain.png)](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/receive-decoder-main-chain.png)
 
 Use a new bus number after the encoder because Bus 01 carries the stereo
 source and Bus 02 carries the encoded field. Multiple Sends may feed one

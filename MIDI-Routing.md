@@ -13,7 +13,7 @@ device generates notes, the instrument plays even if **MIDI OUT = OFF**.
 Selecting **01–16** copies the output to that private bus; it does not
 disable the direct path.
 
-![s3g Relay in Live with MIDI OUT set to 01 and MIDI IN set to OFF](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/relay-midi-out-01.png)
+[![s3g Relay in Live with MIDI OUT set to 01 and MIDI IN set to OFF](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/relay-midi-out-01.png)](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/relay-midi-out-01.png)
 
 This is the simplest setup. No **s3g MIDI Bus to Live** device is needed on
 the same track.
@@ -26,7 +26,7 @@ the same track.
    the Live instrument. Set the bridge's **MIDI IN = 01**.
 3. Use Live's normal track monitoring to hear the destination instrument.
 
-![s3g MIDI Bus to Live in Live with MIDI IN set to 01](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/midi-bus-to-live-in-01.png)
+[![s3g MIDI Bus to Live in Live with MIDI IN set to 01](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/midi-bus-to-live-in-01.png)](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/midi-bus-to-live-in-01.png)
 
 The bridge merges bus MIDI with ordinary incoming Live MIDI on its track. If
 the sender also has an instrument after Relay or Tracker, both that
