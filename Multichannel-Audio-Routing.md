@@ -48,6 +48,13 @@ automatically; no **NEXT** switch is required.
 
    [![Live device chain with Bus Receive 36 on bus 02, Ambi Decoder Speaker, and Main Hardware Out 32](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/receive-decoder-main-chain.png)](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/receive-decoder-main-chain.png)
 
+   Open the Speaker decoder's **EDITOR** to choose its speaker layout and
+   decoding settings. This screenshot shows an SRST 25 speaker field with
+   **ORDER = 3OA**. The decoder's order is a separate setting from the
+   encoder's order and the Send's **CH = 36** bus width.
+
+   [![s3g Ambi Decoder Speaker editor showing the SRST 25 speaker field and 3OA decoder settings](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/ambi-decoder-speaker-editor.png)](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/ambi-decoder-speaker-editor.png)
+
 Use a new bus number after the encoder because Bus 01 carries the stereo
 source and Bus 02 carries the encoded field. Multiple Sends may feed one
 audio bus; their channels are summed at its Receive. Use one Receive
