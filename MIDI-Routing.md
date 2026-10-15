@@ -23,15 +23,25 @@ the same track.
 1. Put Relay or Tracker on the sending MIDI track and set
    **MIDI OUT = 01**.
 2. On the destination MIDI track, put **s3g MIDI Bus to Live** *before*
-   the Live instrument. Set the bridge's **MIDI IN = 01**.
+   the Live instrument. Set the bridge's **MIDI IN = 01**. Choose
+   **MIDI CH = ALL** for every channel, or **01–16** to pass only one.
 3. Use Live's normal track monitoring to hear the destination instrument.
 
 [![s3g MIDI Bus to Live in Live with MIDI IN set to 01](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/midi-bus-to-live-in-01.png)](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/midi-bus-to-live-in-01.png)
 
-The bridge merges bus MIDI with ordinary incoming Live MIDI on its track. If
+The bridge filters only its private bus. Live's **MIDI From** channel chooser
+filters the track input, not MIDI inserted by this bridge; ordinary incoming
+Live MIDI also passes through the bridge unfiltered. Changing **MIDI IN** or
+**MIDI CH** releases held bus notes. The bridge merges the resulting bus MIDI
+with ordinary incoming Live MIDI on its track. If
 the sender also has an instrument after Relay or Tracker, both that
 instrument and the remote instrument can sound. Keep the sender on a
 separate MIDI track when you want only the remote instrument.
+
+For two ordinary Live instruments, use **MIDI OUT = 01** on the sender and
+**MIDI IN = 01** on both bridges. Set one bridge to **MIDI CH = 01** and the
+other to **MIDI CH = 02**. The bus is the shared route; the channel chooses
+which notes each bridge passes on.
 
 ### Example: Relay to Drum Kick and Drum Snare
 
@@ -88,7 +98,8 @@ MIDI path remains separate.
 ## If the notes do not arrive
 
 Check the sender's **MIDI OUT**, the receiver's **MIDI IN**, the destination
-track's monitoring, and any MIDI channel filter inside the receiving plugin.
+track's monitoring, and the bridge's **MIDI CH** or any MIDI channel filter
+inside the receiving plugin.
 **OFF** disconnects a private bus but does not mute direct MIDI on the
 sender's track. Use the bridge's **PANIC** button if bus notes become stuck.
 
