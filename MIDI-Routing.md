@@ -49,10 +49,25 @@ Track 1: s3g Relay ── MIDI OUT 01 ──┬── Track 2: s3g Drum Kick  (M
    Set R2 to **Fixed**, **MIDI Note = 38**, and **MIDI Channel = 2**. For a
    first test, set R3–R8's MIDI Note to **Off** so they do not trigger
    additional hits.
+
+   [![Relay R1 Voice controls set to MIDI channel 1, note 36, and Fixed pitch mode](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/relay-r1-kick-note-ch1.png)](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/relay-r1-kick-note-ch1.png)
+
+   [![Relay R2 Voice controls set to MIDI channel 2, note 38, and Fixed pitch mode](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/relay-r2-snare-note-ch2.png)](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/relay-r2-snare-note-ch2.png)
+
 2. On Track 2, load **s3g Drum Kick** and set the wrapper's
    **MIDI IN = 01**. In its **EDITOR**, set **MIDI RECEIVE = CH 1**.
+
+   [![s3g Drum Kick device in Live with MIDI IN set to 01](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/drum-kick-midi-in-01.png)](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/drum-kick-midi-in-01.png)
+
+   [![Drum Kick editor showing MIDI RECEIVE set to CH 1](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/drum-kick-midi-receive-ch1.png)](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/drum-kick-midi-receive-ch1.png)
+
 3. On Track 3, load **s3g Drum Snare** and set **MIDI IN = 01**. In its
    **EDITOR**, set **MIDI RECEIVE = CH 2**.
+
+   [![s3g Drum Snare device in Live with MIDI IN set to 01](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/drum-snare-midi-in-01.png)](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/drum-snare-midi-in-01.png)
+
+   [![Drum Snare editor showing MIDI RECEIVE set to CH 2](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/drum-snare-midi-receive-ch2.png)](https://raw.githubusercontent.com/s3g/s3g-clap-max/main/package/docs/images/screenshots/drum-snare-midi-receive-ch2.png)
+
 4. Start Live's transport. R1's note 36 plays Kick; R2's note 38 plays
    Snare. Keep both Drum tracks unmuted and use their ordinary stereo
    outputs—no 36-channel audio bus or Main hardware device is needed.
