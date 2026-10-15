@@ -2,7 +2,7 @@
 
 [Standalone Max Setup](https://github.com/s3g/s3g-clap-max/wiki/Standalone-Max-Setup)
 
-[Getting Started](https://github.com/s3g/s3g-clap-max/wiki/Getting-Started)
+[Getting Started](https://github.com/s3g/s3g-clap-max/wiki/Getting-Started-in-Ableton-Live)
 
 [MIDI Routing](https://github.com/s3g/s3g-clap-max/wiki/MIDI-Routing)
 
